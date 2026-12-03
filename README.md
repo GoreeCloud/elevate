@@ -24,3 +24,5 @@ Exit 0 = successful informational preview; 2 = invalid CLI; 3 = denied preview. 
 5. Recovery, revocation, audit privacy, independent review and release gates.
 
 See [security boundary](SECURITY.md), [design and acceptance](docs/design.md). Existing OS access control and connector safeguards remain authoritative. Elevate must never be used to work around a blocked command or provider policy.
+
+Offline lifecycle model: [review state machine](docs/review-lifecycle.md). Not a credential or live approval workflow.
