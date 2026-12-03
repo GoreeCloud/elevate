@@ -1,0 +1,9 @@
+[package]
+name = "gc-elevate"
+version = "0.1.0-dev"
+edition = "2021"
+rust-version = "1.85"
+license = "Apache-2.0"
+description = "Offline administrative request policy preview for GoreeCloud"
+
+[dependencies]
