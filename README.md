@@ -26,3 +26,7 @@ Exit 0 = successful informational preview; 2 = invalid CLI; 3 = denied preview. 
 See [security boundary](SECURITY.md), [design and acceptance](docs/design.md). Existing OS access control and connector safeguards remain authoritative. Elevate must never be used to work around a blocked command or provider policy.
 
 Offline lifecycle model: [review state machine](docs/review-lifecycle.md). Not a credential or live approval workflow.
+
+## License
+
+GoreeCloud-owned source is covered by the [Apache License 2.0](LICENSE). Existing third-party terms and notices remain applicable. This license does not grant runtime privileges or authorization to execute administrative actions.
